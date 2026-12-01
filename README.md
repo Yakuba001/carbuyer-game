@@ -133,3 +133,11 @@ Tested with **1,000 autonomous bots** (`500` buyers / `500` sellers) executing c
   <img src="docs/images/grafana-threads-memory.png" alt="Threads & Memory Allocation" width="100%" /><br/>
   <sub><b>Threads & Memory:</b> 32 live (35 peak) OS carrier threads backing 500 virtual workers with 0 B sustained Old Gen promotion</sub>
 </p>
+
+<p align="center">
+  <a href="https://youtube.com" target="_blank">
+    <b>▶️ Watch Demo: High-Concurrency Java Backend for Car Market Simulator (YouTube)</b>
+  </a>
+  <br/>
+  <sub><b>Demo:</b> Click to watch the simulator benchmark & runtime metrics on YouTube</sub>
+</p>
